@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalles de la Fiesta</title>
+  <style>
+    body {
+      font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, sans-serif;
+      text-align: center;
+      background: linear-gradient(#ff9bd4, #a16eff);
+      color: rgb(209, 66, 231);
+    }
+ .info {
+  margin: 80px auto;
+  padding: 20px;
+  background: rgb(206, 111, 190);
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+  color: #e907c0; /* Color sólido para mayor nitidez */
+  font-weight: bold;
+  font-size: 20px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.3); /* Sombra ligera */
+  animation: glow 1.5s infinite alternate; /* Brillo sutil */
+}
+
+/* Máquina de escribir para párrafos */
+.info p {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid #e907c0; /* Cursor */
+  animation: typing 3s steps(30, end), blink 0.75s step-end infinite;
+}
+
+/* Animación de escritura */
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+/* Brillo sutil del texto */
+@keyframes glow {
+  from { text-shadow: 1px 1px 3px rgba(0,0,0,0.3), 0 0 2px #ff69b4; }
+  to   { text-shadow: 1px 1px 3px rgba(0,0,0,0.3), 0 0 5px #ff69b4; }
+}
+
+    img {
+      width: 200px;
+      margin: 100px;
+    }
+    a {
+      color: #ff4081;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .btn {
+      display: inline-block;
+      background: #f1447e;
+      color: rgb(243, 9, 216);
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-size: 16px;
+      text-decoration: none;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: all 0.3s ease;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+    .btn:hover {
+      background: #d5c4cc;
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+    
+
+    
+   <div class="info">
+  <h2>¡HOLA!</h2>
+  <p>¡Te invitamos al cumpleaños #2 de RENATA!</p>
+    <img src="../Renata/lara.jpeg" alt="Fiesta">
+    <p>📅 <b>Fecha:</b> 29 de Agosto</p>
+    <p>🕓 <b>Hora:</b> 4:00 PM</p>
+    <p>📍 <b>Lugar:</b> <a href="https://maps.app.goo.gl/YCxjqsXUbji2M1c18" target="_blank">Ver ubicación en Google Maps</a></p>
+    <p> ¡No faltes, habrá sorpresas y diversión! </p>
+    <img src="../Renata/rana.jpeg" alt="Regalo">
+
+    <!-- Botón de regreso animado -->
+    <br><br>
+    <a href="../Renata/Invitacion.html" class="btn">⬅ Volver</a>
+  </div>
+</body>
+</html>
